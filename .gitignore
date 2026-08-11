@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+out/
+run/
+run-data/
+src/generated/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+eclipse/
+
+# OS
+.DS_Store
+Thumbs.db

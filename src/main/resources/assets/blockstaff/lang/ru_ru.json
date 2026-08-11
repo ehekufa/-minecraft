@@ -1,0 +1,9 @@
+{
+  "item.blockstaff.block_staff": "Посох блоков",
+  "itemGroup.blockstaff.main": "Посох блоков",
+  "entity.blockstaff.staff_block_projectile": "Блок из посоха",
+  "tooltip.blockstaff.empty": "Пусто — ПКМ по стаку блоков в инвентаре, чтобы положить",
+  "tooltip.blockstaff.stored": "Внутри: %s x%s",
+  "tooltip.blockstaff.help": "ПКМ в мире — блок улетит на 10 блоков вперёд и поставится",
+  "message.blockstaff.empty": "Посох пуст!"
+}

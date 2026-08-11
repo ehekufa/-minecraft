@@ -1,0 +1,9 @@
+{
+  "item.blockstaff.block_staff": "Block Staff",
+  "itemGroup.blockstaff.main": "Block Staff",
+  "entity.blockstaff.staff_block_projectile": "Staff Block",
+  "tooltip.blockstaff.empty": "Empty — right-click a block stack in your inventory to store it",
+  "tooltip.blockstaff.stored": "Stored: %s x%s",
+  "tooltip.blockstaff.help": "Right-click in the world to launch the block 10 blocks forward",
+  "message.blockstaff.empty": "The staff is empty!"
+}
